@@ -1111,3 +1111,43 @@ a.btn-ghost:hover,
   color: var(--ink);
   text-decoration: none;
 }
+
+/* Footer follows the page theme (Nov 30 follow-up): same background and
+   text as the page body, a subtle top border, no dark bar. Links use the
+   page's normal link colour (AA on both themes). */
+.site-footer,
+footer.site-footer,
+:root[data-theme="light"] .site-footer,
+:root[data-theme="dark"] .site-footer {
+  --footer-bg: var(--page);
+  --footer-ink: var(--ink);
+  --footer-line: var(--line);
+  --footer-accent: var(--yellow);
+  background: var(--page);
+  background-color: var(--page);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .site-footer { --footer-accent: #6b5200; }
+}
+:root[data-theme="light"] .site-footer { --footer-accent: #6b5200; }
+:root[data-theme="dark"] .site-footer { --footer-accent: var(--yellow); }
+
+.site-footer .footer-brand,
+:root[data-theme="light"] .site-footer .footer-brand,
+:root[data-theme="dark"] .site-footer .footer-brand {
+  color: var(--ink);
+}
+
+.site-footer a:not(.footer-brand),
+.site-footer .footer-credits a,
+:root[data-theme="light"] .site-footer a:not(.footer-brand),
+:root[data-theme="dark"] .site-footer a:not(.footer-brand),
+:root[data-theme="light"] .footer-credits a,
+:root[data-theme="dark"] .footer-credits a {
+  color: var(--footer-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
