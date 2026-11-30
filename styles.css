@@ -857,17 +857,17 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
 .site-footer {
   border-top: 1px solid var(--line);
   margin-top: 2.5rem;
-  padding: 3rem 0 0;
+  padding: 2.75rem 0 0;
   color: var(--muted);
   font-size: 0.95rem;
 }
 .footer-top {
   display: grid;
-  gap: 2.1rem 2rem;
+  gap: 2rem 1.75rem;
   align-items: start;
 }
 .footer-brand-col { min-width: 0; }
-.footer-brand { margin: 0 0 0.85rem; }
+.footer-brand { margin: 0 0 0.75rem; }
 .footer-brand .brand-lockup { height: 34px; }
 .footer-tagline {
   margin: 0;
@@ -911,17 +911,23 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
 .footer-bottom {
   border-top: 1px solid var(--line);
   margin-top: 2.5rem;
-  padding: 1.2rem 0 1.7rem;
+  padding: 1.75rem 0 2.25rem;
   display: grid;
-  gap: 0.45rem;
+  gap: 1.5rem;
+  align-items: start;
 }
 .footer-bottom p { margin: 0; }
+.footer-legal-meta,
+.footer-legal-notes {
+  display: grid;
+  gap: 0.85rem;
+  min-width: 0;
+}
 .footer-bottom-primary {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.35rem 1.5rem;
-  align-items: baseline;
+  display: grid;
+  gap: 0.3rem;
+  align-items: start;
+  justify-items: start;
 }
 .footer-copy {
   color: var(--ink);
@@ -932,12 +938,21 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
 }
 .footer-everywhere {
   color: var(--muted);
+  line-height: 1.45;
+}
+.footer-operator,
+.footer-address {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
 }
 .footer-disclaimer {
-  max-width: 42rem;
+  color: var(--ink);
+  line-height: 1.5;
 }
 .footer-credits {
   font-size: 0.82rem;
+  line-height: 1.5;
 }
 .footer-credits a,
 :root[data-theme="light"] .footer-credits a,
@@ -956,8 +971,12 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
     gap: 2.4rem 2.2rem;
   }
   .footer-brand-col { grid-column: auto; padding-right: 1rem; }
+  .footer-bottom {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 3rem;
+    row-gap: 1.5rem;
+  }
 }
-
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -1002,11 +1021,4 @@ a.btn-ghost:hover,
 :root[data-theme="light"] a.btn-ghost:hover {
   color: var(--ink);
   text-decoration: none;
-}
-
-.footer-operator,
-.footer-address {
-  font-size: 0.9rem;
-  color: var(--muted);
-  max-width: 42rem;
 }
