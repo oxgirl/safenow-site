@@ -15,7 +15,7 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -46,21 +46,23 @@
           </svg>
         </a>
         <nav class="site-nav site-nav-desktop" aria-label="Site">
-            <a href="/#features">Features</a>
-            <a href="/#pricing">Payment</a>
-            <a href="/#faq">FAQ</a>
-            <a href="/privacy/">Privacy</a>
+            <a href="/">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
             <a href="/support/" aria-current="page">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
         </nav>
         <div class="header-tools">
           <details class="nav-menu">
-            <summary>Menu</summary>
+            <summary aria-expanded="false">Menu</summary>
             <nav class="site-nav" aria-label="Site">
-              <a href="/#features">Features</a>
-              <a href="/#pricing">Payment</a>
-              <a href="/#faq">FAQ</a>
-              <a href="/privacy/">Privacy</a>
-              <a href="/support/" aria-current="page">Support</a>
+            <a href="/">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/support/" aria-current="page">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
             </nav>
           </details>
           <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
@@ -75,11 +77,17 @@
         </div>
       </div>
     </header>
-    <main id="main" class="page-hero">
-      <div class="wrap">
-        <article class="doc">
+    <main id="main">
+      <header class="page-band">
+        <div class="wrap">
           <h1>Support</h1>
-          <p>SafeNow is an emergency guide you keep on your phone. It is not a rescue service.</p>
+          <p class="lede">SafeNow is an emergency guide you keep on your phone. It is not a rescue service.</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="wrap">
+          <article class="support-body">
           <h2>If you are in danger now</h2>
           <p class="warn"><strong>Follow local officials.</strong> Use the emergency number published for the country or area you are in. The SOS screen in SafeNow is a light and sound on this phone only. It does not place a call and it does not contact emergency services. This website cannot see where you are.</p>
           <h2>How to get help with the app</h2>
@@ -98,7 +106,8 @@
           <h2>This version does not take payment</h2>
           <p>There is no account, no in-app purchase, and no billing in this version. Safety features are not locked.</p>
         </article>
-      </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <div class="wrap">
@@ -116,6 +125,17 @@
             </a>
             <p class="footer-tagline">Emergency guidance you keep on your phone.</p>
           </div>
+          <nav class="footer-col" aria-label="Site">
+            <h2 class="footer-heading">Site</h2>
+            <ul class="footer-list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/features/">Features</a></li>
+              <li><a href="/maps/">SafeNow Maps</a></li>
+              <li><a href="/faq/">FAQ</a></li>
+              <li><a href="/support/">Support</a></li>
+              <li><a href="/agencies/">For Agencies</a></li>
+            </ul>
+          </nav>
           <nav class="footer-col" aria-label="Footer">
             <h2 class="footer-heading" id="footer-legal-heading">Legal</h2>
             <ul class="footer-list">
@@ -131,6 +151,7 @@
         </div>
       </div>
     </footer>
+    <script src="/nav.js"></script>
     <script src="/theme.js"></script>
   </body>
 </html>

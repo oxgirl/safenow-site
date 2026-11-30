@@ -33,7 +33,7 @@
     </script>
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+        <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label="SafeNow">
@@ -47,21 +47,23 @@
           </svg>
         </a>
         <nav class="site-nav site-nav-desktop" aria-label="Site">
-            <a href="/#features">Features</a>
-            <a href="/#pricing">Payment</a>
-            <a href="/#faq">FAQ</a>
-            <a href="/privacy/">Privacy</a>
+            <a href="/">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
             <a href="/support/">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
         </nav>
         <div class="header-tools">
           <details class="nav-menu">
-            <summary>Menu</summary>
+            <summary aria-expanded="false">Menu</summary>
             <nav class="site-nav" aria-label="Site">
-              <a href="/#features">Features</a>
-              <a href="/#pricing">Payment</a>
-              <a href="/#faq">FAQ</a>
-              <a href="/privacy/">Privacy</a>
-              <a href="/support/">Support</a>
+            <a href="/">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/support/">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
             </nav>
           </details>
           <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
@@ -88,7 +90,7 @@
         </article>
       </div>
     </main>
-    <footer class="site-footer">
+        <footer class="site-footer">
       <div class="wrap">
         <div class="footer-top">
           <div class="footer-brand-col">
@@ -104,6 +106,17 @@
             </a>
             <p class="footer-tagline">Emergency guidance you keep on your phone.</p>
           </div>
+          <nav class="footer-col" aria-label="Site">
+            <h2 class="footer-heading">Site</h2>
+            <ul class="footer-list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/features/">Features</a></li>
+              <li><a href="/maps/">SafeNow Maps</a></li>
+              <li><a href="/faq/">FAQ</a></li>
+              <li><a href="/support/">Support</a></li>
+              <li><a href="/agencies/">For Agencies</a></li>
+            </ul>
+          </nav>
           <nav class="footer-col" aria-label="Footer">
             <h2 class="footer-heading" id="footer-legal-heading">Legal</h2>
             <ul class="footer-list">
@@ -119,6 +132,7 @@
         </div>
       </div>
     </footer>
+    <script src="/nav.js"></script>
     <script src="/theme.js"></script>
   </body>
 </html>

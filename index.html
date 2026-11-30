@@ -15,7 +15,7 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -30,7 +30,20 @@
         if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
       } catch (e) {}
     </script>
-  </head>
+    <script>
+      (function () {
+        var map = {
+          "#features": "/features/",
+          "#pricing": "/features/#pricing",
+          "#safety": "/features/#safety",
+          "#privacy-promise": "/features/#privacy-promise",
+          "#languages": "/features/#languages",
+          "#faq": "/faq/"
+        };
+        var dest = map[location.hash];
+        if (dest) location.replace(dest);
+      })();
+    </script>  </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
@@ -46,21 +59,23 @@
           </svg>
         </a>
         <nav class="site-nav site-nav-desktop" aria-label="Site">
-            <a href="/#features">Features</a>
-            <a href="/#pricing">Payment</a>
-            <a href="/#faq">FAQ</a>
-            <a href="/privacy/">Privacy</a>
+            <a href="/" aria-current="page">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
             <a href="/support/">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
         </nav>
         <div class="header-tools">
           <details class="nav-menu">
-            <summary>Menu</summary>
+            <summary aria-expanded="false">Menu</summary>
             <nav class="site-nav" aria-label="Site">
-              <a href="/#features">Features</a>
-              <a href="/#pricing">Payment</a>
-              <a href="/#faq">FAQ</a>
-              <a href="/privacy/">Privacy</a>
-              <a href="/support/">Support</a>
+            <a href="/" aria-current="page">Home</a>
+            <a href="/features/">Features</a>
+            <a href="/maps/">SafeNow Maps</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/support/">Support</a>
+            <a href="/agencies/" class="nav-agencies">For Agencies</a>
             </nav>
           </details>
           <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
@@ -89,7 +104,7 @@
               <span class="store-soon"><span>Android</span><small>Coming soon</small></span>
             </p>
             <p class="hero-actions">
-              <a class="btn btn-primary" href="#features">See what it includes</a>
+              <a class="btn btn-primary" href="/features/">See what it includes</a>
               <a class="btn btn-ghost" href="/support/">Get support</a>
             </p>
             <p class="status">SafeNow for iPhone is in testing. It is not yet available to download for iPhone or Android.</p>
@@ -110,300 +125,22 @@
         </div>
       </section>
 
-      <section class="section band" id="features">
+      <section class="section home-card-section" aria-label="Site sections">
         <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">On the phone</p>
-            <h2>Tools that stay with you</h2>
-            <p>Guides, places you save, and tools stay on the device. There is no account and no SafeNow server for your notes.</p>
-          </div>
-
-          <div class="shot-gallery" role="list">
-            <div role="listitem">
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/places.webp 1x, /images/places@2x.webp 2x" />
-                <img src="/images/places.png"
-                     srcset="/images/places.png 1x, /images/places@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow Places screen, with a My places area that has no saved places yet, an Add my place button, filters for shelters and other places, including Shelter, Hospital, Clinic, Water source, and Assembly point, and a notice that OpenStreetMap is community data, it may be wrong, and to follow official instructions."
-                     loading="lazy" />
-              </picture>
-            </figure>
-            <p class="phone-caption">Places</p>
-            </div>
-            <div role="listitem">
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/checklists.webp 1x, /images/checklists@2x.webp 2x" />
-                <img src="/images/checklists.png"
-                     srcset="/images/checklists.png 1x, /images/checklists@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow Evacuate checklist, Essentials group, with 0 of 20 items checked. Visible items include water (1 gallon, about 4 liters, per person per day), food (non-perishable, for several days, plus a manual can opener), and prescription medications. The screen cites the Ready.gov emergency kit and the Red Cross supply list, and notes that a native speaker should review machine-assisted translations."
-                     loading="lazy" />
-              </picture>
-            </figure>
-            <p class="phone-caption">Checklists</p>
-            </div>
-            <div role="listitem">
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/first-aid.webp 1x, /images/first-aid@2x.webp 2x" />
-                <img src="/images/first-aid.png"
-                     srcset="/images/first-aid.png 1x, /images/first-aid@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow First aid and survival screen, with first-aid topics (CPR, severe bleeding, burns, choking, fractures, hypothermia, and heat illness) and topics for making water safer, building a simple shelter, fire without a lighter, and sanitation."
-                     loading="lazy" />
-              </picture>
-            </figure>
-            <p class="phone-caption">First aid</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="wrap">
-          <article class="feature-row">
-            <div class="feature-copy">
-              <p class="kicker">Shelter compass</p>
-              <h3>A heading toward a nearby place</h3>
-              <p>A large arrow points toward a nearby place, with the distance and a walking time. It uses this phone’s location and motion sensors on the device. A street map is not required.</p>
-              <p>SafeNow does not invent shelters. Places come from official lists you load, OpenStreetMap data you download, or places you enter yourself. If none are loaded, the app says that no verified data is available.</p>
-            </div>
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/compass.webp 1x, /images/compass@2x.webp 2x" />
-                <img src="/images/compass.png"
-                     srcset="/images/compass.png 1x, /images/compass@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow compass screen heading toward Kindred Hospital - Santa Ana, credited to OpenStreetMap (ODbL), with a large yellow arrow pointing northwest, a distance of 2.8 km (1.7 mi), and a 35-minute walk."
-                     loading="lazy" />
-              </picture>
-            </figure>
-          </article>
-
-          <article class="feature-row flip">
-            <div class="feature-copy">
-              <p class="kicker">Checklists</p>
-              <h3>What to pack, kept on this phone</h3>
-              <p>Go-bag lists based on the Ready.gov emergency kit and the Red Cross supply list. Check items on the phone. They stay here with no account.</p>
-            </div>
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/checklists.webp 1x, /images/checklists@2x.webp 2x" />
-                <img src="/images/checklists.png"
-                     srcset="/images/checklists.png 1x, /images/checklists@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow Evacuate checklist, Essentials group, with 0 of 20 items checked. Visible items include water (1 gallon, about 4 liters, per person per day), food (non-perishable, for several days, plus a manual can opener), and prescription medications. The screen cites the Ready.gov emergency kit and the Red Cross supply list, and notes that a native speaker should review machine-assisted translations."
-                     loading="lazy" />
-              </picture>
-            </figure>
-          </article>
-
-          <article class="feature-row">
-            <div class="feature-copy">
-              <p class="kicker">Twenty languages</p>
-              <h3>Written to be used anywhere</h3>
-              <p>SafeNow is being built in 20 languages. Text in languages other than English, including first-aid steps, was translated with machine assistance and still needs review by a native speaker.</p>
-            </div>
-            <figure class="device-shadow">
-              <picture>
-                <source type="image/webp"
-                        srcset="/images/phrases.webp 1x, /images/phrases@2x.webp 2x" />
-                <img src="/images/phrases.png"
-                     srcset="/images/phrases.png 1x, /images/phrases@2x.png 2x"
-                     width="300" height="626"
-                     alt="SafeNow phrase card headed Show this card, with English lines for help, water, a doctor, being hurt, shelter, and family."
-                     loading="lazy" />
-              </picture>
-            </figure>
-          </article>
-        </div>
-      </section>
-
-      <section class="section band">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Also on the phone</p>
-            <h2>More tools, same rules</h2>
-            <p>Each of these stays on the device. None of them contact emergency services for you.</p>
-          </div>
-          <div class="card-grid">
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v10M7 12h10"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>
-              <h3>First aid, including CPR</h3>
-              <p>Short topics such as CPR, bleeding, burns, and choking. Text in languages other than English, including first-aid steps, was translated with machine assistance and still needs review by a native speaker. This is reference guidance, not a substitute for training or official care.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
-              <h3>SOS is local only</h3>
-              <p>The SOS screen can flash the screen, play an optional alarm, and use the torch if the phone allows it. It does not place a call and does not contact emergency services.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
-              <h3>Family medical card</h3>
-              <p>Store blood type, allergies, and other notes on the device. There is no account and no SafeNow server for this card.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v10H4zM4 8l8-4 8 4M12 8v10"/></svg>
-              <h3>Supply tracker</h3>
-              <p>A supplies list you keep on the phone, so you can see what you already have on hand.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M19 10v4M7 12h6"/></svg>
-              <h3>Battery saver</h3>
-              <p>A mode that switches the app to a darker screen, to reduce what the display is doing.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 12l2.5 2.5L16 9"/></svg>
-              <h3>Readiness check</h3>
-              <p>A checklist that shows whether guides are in the app, whether a real shelter is saved, and whether a family plan has been started. It is a reminder on this phone, not a certification that the app has been tested on a physical device in airplane mode.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v9H8l-3 3V6z"/></svg>
-              <h3>Phrase cards</h3>
-              <p>Short cards for asking for help, water, a doctor, shelter, and family, in the language you choose.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4l8 2v14l-8-2V4zM8 4L4 6v14l4-2M16 6l4-2v14l-4 2"/></svg>
-              <h3>Downloadable maps</h3>
-              <p>Download a map while you are online: the area around your location, or a larger area, Southern California or all of California. SafeNow Maps includes driving directions, with times estimated from road types, not live traffic. Map data comes from OpenStreetMap and can be incomplete.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section band" id="safety">
-        <div class="wrap">
-          <div class="panel warn-panel">
-            <h2>Safety disclaimer</h2>
-            <p class="warn"><strong>The SOS screen is a light and sound on this phone only.</strong> SafeNow does not place a call and does not contact emergency services. If you are in danger, use the official emergency number for the area you are in.</p>
-            <p>SafeNow does not replace official warnings. If authorities tell you to do something else, do that.</p>
-            <p>SafeNow does not invent shelters. Community map data from OpenStreetMap can be incomplete. Load a real list from your community before a crisis when you can. If no official list is loaded, the app says that no verified data is available.</p>
-            <p>Guide text in languages other than English was translated with machine assistance and still needs review by a native speaker. First-aid pages are reference guidance, not a substitute for training or professional care.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="pricing">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Payment</p>
-            <h2>No account and no in-app purchases</h2>
-            <p>There is no account, no in-app purchase, and no billing. Every safety feature stays open.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section band" id="privacy-promise">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Privacy</p>
-            <h2>A simple privacy promise</h2>
-            <p>There is no account, and there is no SafeNow server for your notes. Read the full <a href="/privacy/">privacy policy</a>.</p>
-          </div>
-          <div class="promise-grid">
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
-              <h3>No account, no analytics</h3>
-              <p>SafeNow has no login. It does not include an analytics, advertising, crash, or tracking SDK. It does not sell personal information.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
-              <h3>Location stays on the phone</h3>
-              <p>The compass uses this device’s location and motion sensors on the device. That location is not sent to SafeNow.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h10a3 3 0 0 1 3 3v11H8a3 3 0 0 0-3 3V5z"/><path d="M5 19a3 3 0 0 1 3-3h13"/></svg>
-              <h3>Your notes stay here</h3>
-              <p>Places, family notes, the medical card, checklist ticks, language, and settings are stored on the device. Uninstalling the app or clearing the site data removes them.</p>
-            </article>
-            <article class="card">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v2M10 13v5M14 10v8M18 7v11"/></svg>
-              <h3>Network only when you ask</h3>
-              <p>City search, nearby map data, and street-map tiles go to public OpenStreetMap services only if you request them while you are online.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="languages">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Languages</p>
-            <h2>Twenty languages</h2>
-            <p>SafeNow is meant to be used anywhere. Guide text other than English was translated with machine assistance and still needs review by a native speaker.</p>
-          </div>
-          <ul class="lang-list">
-            <li>English</li>
-            <li>Español</li>
-            <li>Français</li>
-            <li>Deutsch</li>
-            <li>Português</li>
-            <li lang="ar">العربية</li>
-            <li lang="fa">فارسی</li>
-            <li lang="he">עברית</li>
-            <li>Українська</li>
-            <li lang="ru">Русский</li>
-            <li lang="zh">中文（简体）</li>
-            <li lang="hi">हिन्दी</li>
-            <li lang="ja">日本語</li>
-            <li lang="ko">한국어</li>
-            <li>Türkçe</li>
-            <li>Tiếng Việt</li>
-            <li>Bahasa Indonesia</li>
-            <li lang="ur">اردو</li>
-            <li lang="bn">বাংলা</li>
-            <li>Kiswahili</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section band" id="faq">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Questions</p>
-            <h2>Questions</h2>
-          </div>
-          <div class="faq">
-            <details>
-              <summary>Does SafeNow contact emergency services?</summary>
-              <p>No. The SOS screen is a light and sound on this phone only. It does not place a call and it does not contact emergency services. If you are in danger, use the official emergency number for the area you are in.</p>
-            </details>
-            <details>
-              <summary>Are there in-app purchases?</summary>
-              <p>There is no account, no in-app purchase, and no billing. Safety features are not locked.</p>
-            </details>
-            <details>
-              <summary>When will it be available to download?</summary>
-              <p>SafeNow for iPhone is in testing. It is not yet available to download for iPhone or Android.</p>
-            </details>
-            <details>
-              <summary>Where do the shelters come from?</summary>
-              <p>SafeNow does not invent shelters. Places come from official lists you load, OpenStreetMap data you download, or places you enter yourself. If none are loaded, the app says that no verified data is available. Community map data can be incomplete.</p>
-            </details>
-            <details>
-              <summary>Do I need an account?</summary>
-              <p>No. There is no account and no login. Places, family notes, medical card details, and checklist ticks stay on the device. See the <a href="/privacy/">privacy policy</a>.</p>
-            </details>
-            <details>
-              <summary>Where does the guidance come from?</summary>
-              <p>Guidance is drawn from Ready.gov, FEMA, CDC, the American Red Cross, and public-domain U.S. Army survival manuals. Map data is © OpenStreetMap contributors, ODbL. SafeNow does not replace official warnings.</p>
-            </details>
-            <details>
-              <summary>Are the translations finished?</summary>
-              <p>The app is being built in 20 languages. Text in languages other than English, including first-aid steps, was translated with machine assistance and still needs review by a native speaker.</p>
-            </details>
-            <details>
-              <summary>How do I get help with the app?</summary>
-              <p>See the <a href="/support/">support page</a>. For help, email <a href="mailto:partners@safenow.help">partners@safenow.help</a>. Please do not include medical details, exact home addresses, or other sensitive information.</p>
-            </details>
+          <div class="home-cards">
+            <a class="home-card" href="/features/">
+              <h2>Tools that stay with you</h2>
+              <p>Guides, places you save, and tools stay on the device. There is no account and no SafeNow server for your notes.</p>
+            </a>
+            <a class="home-card" href="/maps/">
+              <h2>Downloadable maps</h2>
+              <p>Download a map while you are online: the area around your location, or a larger area, Southern California or all of California.</p>
+            </a>
+            <a class="home-card" href="/agencies/">
+              <h2>For Agencies</h2>
+              <!-- Draft: copy pending review -->
+              <p class="empty-slot"><span class="draft-note">Copy pending Alany + Legal</span></p>
+            </a>
           </div>
         </div>
       </section>
@@ -424,6 +161,17 @@
             </a>
             <p class="footer-tagline">Emergency guidance you keep on your phone.</p>
           </div>
+          <nav class="footer-col" aria-label="Site">
+            <h2 class="footer-heading">Site</h2>
+            <ul class="footer-list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/features/">Features</a></li>
+              <li><a href="/maps/">SafeNow Maps</a></li>
+              <li><a href="/faq/">FAQ</a></li>
+              <li><a href="/support/">Support</a></li>
+              <li><a href="/agencies/">For Agencies</a></li>
+            </ul>
+          </nav>
           <nav class="footer-col" aria-label="Footer">
             <h2 class="footer-heading" id="footer-legal-heading">Legal</h2>
             <ul class="footer-list">
@@ -439,6 +187,7 @@
         </div>
       </div>
     </footer>
+    <script src="/nav.js"></script>
     <script src="/theme.js"></script>
   </body>
 </html>
