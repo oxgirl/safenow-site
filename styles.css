@@ -1371,6 +1371,15 @@ a.home-card:hover {
 .agencies-col h2 + p { margin-top: 0; }
 .agencies-col h2:not(:first-child) { margin-top: 32px; }
 
+.home-card > p:last-child { margin-bottom: 0; }
+.home-card > p a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.page-band .lede + p { margin: 8px 0 0; color: var(--muted); }
+
+
 /* Maps: copy + empty pending phone slot */
 .maps-layout {
   display: grid;
