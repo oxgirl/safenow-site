@@ -497,6 +497,7 @@ a.btn-ghost:hover,
   width: min(100%, 280px);
   background: #0b0c09;
   border-radius: 2.55rem;
+  overflow: hidden;
   padding: 0.62rem;
   box-shadow:
     0 0 0 1px #2a2c26,
@@ -516,11 +517,15 @@ a.btn-ghost:hover,
 }
 .device-screen img,
 .device-screen picture,
-.device-screen picture img {
+.device-screen video,
+.device-screen picture img,
+.device-screen picture video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
+  overflow: hidden;
+  border-radius: inherit;
 }
 .device figcaption,
 .phone-caption {
@@ -530,21 +535,30 @@ a.btn-ghost:hover,
   margin: 0.85rem 0 0;
 }
 
-/* Baked-frame app shots (hero, gallery, features): shadow only. Do not add .device chrome. */
+/* Baked-frame app shots (hero, gallery, features): shadow only. Do not add .device chrome.
+   Clip the screen to the frame corner so it cannot stick out past the rounded
+   phone. Radius is 39px at the 300px artboard (13% of width; 6.23% of height
+   so the corner stays circular as the mockup scales on desktop and mobile). */
 .device-shadow {
   width: min(100%, 300px);
   margin: 0;
   filter: none;
+  overflow: hidden;
+  border-radius: 13% / 6.23%;
   box-shadow:
     var(--shadow),
     0 0 80px color-mix(in srgb, var(--yellow) 12%, transparent);
 }
 .device-shadow img,
 .device-shadow picture,
-.device-shadow picture img {
+.device-shadow video,
+.device-shadow picture img,
+.device-shadow picture video {
   width: 100%;
   height: auto;
   display: block;
+  overflow: hidden;
+  border-radius: inherit;
 }
 
 @media (min-width: 880px) {
