@@ -19,4 +19,7 @@ Disallow: /
 User-agent: meta-externalagent
 Disallow: /
 
+User-agent: Amazonbot
+Disallow: /
+
 Sitemap: https://safenow.help/sitemap.xml
