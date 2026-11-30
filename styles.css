@@ -853,11 +853,12 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
 }
 .page-hero h1 { margin-bottom: 0.5rem; }
 
+
 /* SafeNow site footer — design spec 2026-11-30
    Drop-in replacement for the Footer block in styles.css on
    oxgirl/safenow-site PR #15 (wording/maps-card-larger-areas).
    Re-pulled head at 10:28 AM PT: 6199c57a515b338f97a8100ec3026f081d90c547.
-   Replace styles.css lines 856–979 (the `/* Footer */` block through
+   Replace styles.css lines 856–979 (the Footer block through
    the 900px footer media query). Do not ship the preview harness.
 
    Tokens are scoped to .site-footer so the bar stays dark #10110E
@@ -869,17 +870,17 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
   --footer-ink: #F6F3E8;
   --footer-accent: #FFC400;
   --footer-line: #616359; /* 3.10:1 on #10110E, hairline only */
-  --footer-font: "Atkinson Hyperlegible", var(--font, "Segoe UI", "Helvetica Neue", system-ui, sans-serif);
-  --footer-display: Outfit, var(--display, "Segoe UI", "Helvetica Neue", system-ui, sans-serif);
+  --footer-font: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+  --footer-display: Outfit, "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
   --footer-size-body: 1rem;     /* 16px */
   --footer-size-heading: 0.875rem; /* 14px */
   --footer-size-small: 0.8125rem;  /* 13px */
   --footer-space: 8px;
 
-  background: var(--footer-bg);
-  color: var(--footer-ink);
-  font-family: var(--footer-font);
-  font-size: var(--footer-size-body);
+  background: #10110E;
+  color: #F6F3E8;
+  font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+  font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
   margin-top: 64px;
@@ -1038,17 +1039,24 @@ a.cta, a.cta:hover { color: var(--yellow-ink); text-decoration: none; }
 
 /* Light or dark page theme must not recolor this bar. */
 :root[data-theme="light"] .site-footer,
-:root[data-theme="dark"] .site-footer,
-:root[data-theme="light"] .site-footer a,
-:root[data-theme="dark"] .site-footer a,
+:root[data-theme="dark"] .site-footer {
+  background: #10110E;
+  color: #F6F3E8;
+}
+
 :root[data-theme="light"] .site-footer .footer-brand,
 :root[data-theme="dark"] .site-footer .footer-brand {
-  color: var(--footer-ink);
+  color: #F6F3E8;
 }
 
 :root[data-theme="light"] .site-footer a:not(.footer-brand),
 :root[data-theme="dark"] .site-footer a:not(.footer-brand) {
   color: var(--footer-accent);
+}
+
+footer.site-footer {
+  background-color: #10110E;
+  color: #F6F3E8;
 }
 
 /* Support page mailing address (not in the footer). */
