@@ -47,22 +47,40 @@
           </svg>
         </a>
         <nav class="site-nav site-nav-desktop" aria-label="Site">
-            <a href="/#features">Features</a>
-            <a href="/#pricing">Payment</a>
-            <a href="/#faq">FAQ</a>
-            <a href="/privacy/">Privacy</a>
-            <a href="/support/">Support</a>
+          <a href="/#features">Features</a>
+          <details class="nav-dropdown">
+            <summary>About</summary>
+            <div class="nav-dropdown-panel">
+              <a href="/about/">About us</a>
+              <a href="/mission/">Mission</a>
+              <a href="/milestones/">Milestones</a>
+            </div>
+          </details>
+          <a href="/support/">Support</a>
         </nav>
         <div class="header-tools">
+          <a class="btn btn-primary header-cta header-cta-desktop" href="https://apps.apple.com/us/app/safenow-maps/id6839072219" rel="noopener noreferrer">Get SafeNow Maps</a>
           <details class="nav-menu">
-            <summary>Menu</summary>
-            <nav class="site-nav" aria-label="Site">
-              <a href="/#features">Features</a>
-              <a href="/#pricing">Payment</a>
-              <a href="/#faq">FAQ</a>
-              <a href="/privacy/">Privacy</a>
-              <a href="/support/">Support</a>
-            </nav>
+            <summary>
+              <span class="visually-hidden">Menu</span>
+              <span class="icon-hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="icon-close" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M6 6l12 12M18 6L6 18" /></svg>
+              </span>
+            </summary>
+            <div class="nav-menu-panel">
+              <nav class="site-nav" aria-label="Site">
+                <a href="/#features">Features</a>
+                <p class="nav-group-label" id="mobile-about-label">About</p>
+                <div class="nav-group" role="group" aria-labelledby="mobile-about-label">
+                  <a href="/about/">About us</a>
+                  <a href="/mission/">Mission</a>
+                  <a href="/milestones/">Milestones</a>
+                </div>
+                <a href="/support/">Support</a>
+              </nav>
+              <a class="btn btn-primary header-cta" href="https://apps.apple.com/us/app/safenow-maps/id6839072219" rel="noopener noreferrer">Get SafeNow Maps</a>
+            </div>
           </details>
           <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
             <svg class="icon-light" viewBox="0 0 24 24" aria-hidden="true">
@@ -102,24 +120,46 @@
             </g>
           </svg>
             </a>
-            <p class="footer-tagline">Emergency guidance you keep on your phone.</p>
-            <p class="footer-everywhere">Made for everyone, everywhere.</p>
           </div>
-          <nav class="footer-col" aria-label="Footer">
+                    <nav class="footer-col" aria-labelledby="footer-site-heading">
+            <h2 class="footer-heading" id="footer-site-heading">Site</h2>
+            <ul class="footer-list">
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </nav>
+<nav class="footer-col" aria-labelledby="footer-company-heading">
+            <h2 class="footer-heading" id="footer-company-heading">Company</h2>
+            <ul class="footer-list">
+              <li><a href="/about/">About</a></li>
+              <li><a href="/mission/">Mission</a></li>
+              <li><a href="/milestones/">Milestones</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-labelledby="footer-legal-heading">
             <h2 class="footer-heading" id="footer-legal-heading">Legal</h2>
             <ul class="footer-list">
               <li><a href="/privacy/">Privacy Policy</a></li>
+              <li><a href="/support/">Support</a></li>
               <li><a href="/support/#contact">Contact</a></li>
+              <li><a href="mailto:partners@safenow.help">partners@safenow.help</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-labelledby="footer-apps-heading">
+            <h2 class="footer-heading" id="footer-apps-heading">Apps</h2>
+            <ul class="footer-list">
+              <li><a href="https://apps.apple.com/us/app/safenow-maps/id6839072219" rel="noopener noreferrer">SafeNow Maps on the App Store</a></li>
             </ul>
           </nav>
         </div>
         <div class="footer-bottom">
-          <p class="footer-copy"><span class="footer-copyright">© 2026 SafeNow. All rights reserved.</span><span class="footer-sep" aria-hidden="true"> · </span><span class="footer-operator">safenow.help is operated by SafeNow LLC.</span></p>
+          <p class="footer-copy"><span class="footer-copyright">&copy; 2026 SafeNow LLC</span><span class="footer-operator">safenow.help is operated by SafeNow LLC.</span></p>
           <p class="footer-disclaimer">SafeNow does not replace emergency services. In danger, call your local emergency number.</p>
           <p class="footer-credits">Guidance is drawn from Ready.gov, FEMA, CDC, the American Red Cross, and public-domain U.S. Army survival manuals.<br />Map data is © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ODbL.</p>
         </div>
       </div>
     </footer>
     <script src="/theme.js"></script>
+    <script src="/nav.js"></script>
   </body>
 </html>

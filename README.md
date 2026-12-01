@@ -5,6 +5,9 @@ Public marketing, privacy, and support pages for SafeNow.
 Live site: https://safenow.help/
 
 - Home: `/`
+- About us: `/about/` (also `/about.html`)
+- Our mission: `/mission/` (also `/mission.html`)
+- Milestones: `/milestones/` (also `/milestones.html`)
 - Privacy policy: `/privacy/` (also `/privacy.html`)
 - Support: `/support/` (also `/support.html`)
 
