@@ -1111,3 +1111,130 @@ a.btn-ghost:hover,
   color: var(--ink);
   text-decoration: none;
 }
+
+/* Company pages */
+.doc-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1.4rem;
+}
+.doc-subnav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  background: var(--bg);
+}
+.doc-subnav a:hover,
+.doc-subnav a[aria-current="page"] {
+  background: var(--bg-2);
+  text-decoration: none;
+  color: var(--ink);
+}
+:root[data-theme="light"] .doc-subnav a,
+:root[data-theme="dark"] .doc-subnav a {
+  color: var(--ink);
+}
+
+.milestone-list {
+  list-style: none;
+  margin: 0 0 1.6rem;
+  padding: 0;
+}
+.milestone-list > li {
+  margin: 0 0 1.15rem;
+  padding: 0 0 1.15rem;
+  border-bottom: 1px solid var(--line);
+}
+.milestone-list > li:last-child {
+  margin-bottom: 0;
+}
+.milestone-list .milestone-date {
+  margin: 0 0 0.3rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.milestone-list p { margin: 0 0 0.4rem; }
+.milestone-list p:last-child { margin-bottom: 0; }
+
+/* Footer follows the page theme: same background and text as the page,
+   a subtle top border, no always-dark bar. Links use the page's normal
+   link color and stay underlined. Multi-column Company / Legal / Apps. */
+.site-footer,
+footer.site-footer,
+:root[data-theme="light"] .site-footer,
+:root[data-theme="dark"] .site-footer {
+  --footer-bg: var(--page);
+  --footer-ink: var(--ink);
+  --footer-line: var(--line);
+  --footer-accent: var(--yellow);
+  background: var(--page);
+  background-color: var(--page);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+  margin-top: 0;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .site-footer { --footer-accent: #6b5200; }
+}
+:root[data-theme="light"] .site-footer { --footer-accent: #6b5200; }
+:root[data-theme="dark"] .site-footer { --footer-accent: var(--yellow); }
+
+.site-footer .footer-brand,
+:root[data-theme="light"] .site-footer .footer-brand,
+:root[data-theme="dark"] .site-footer .footer-brand {
+  color: var(--ink);
+}
+
+.site-footer a:not(.footer-brand),
+.site-footer .footer-credits a,
+:root[data-theme="light"] .site-footer a:not(.footer-brand),
+:root[data-theme="dark"] .site-footer a:not(.footer-brand),
+:root[data-theme="light"] .footer-credits a,
+:root[data-theme="dark"] .footer-credits a {
+  color: var(--footer-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1.15fr) repeat(3, minmax(8rem, 1fr));
+  gap: 32px 40px;
+  align-items: start;
+  padding-bottom: 48px;
+}
+
+.footer-copy {
+  min-width: 0;
+}
+
+@media (max-width: 71.99rem) and (min-width: 48rem) {
+  .footer-top {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px 40px;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .site-footer, footer.site-footer { margin-top: 0; }
+
+  .footer-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding-bottom: 32px;
+  }
+}
