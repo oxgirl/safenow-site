@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://safenow.help/</loc></url>
-  <url><loc>https://safenow.help/privacy/</loc></url>
+  <url><loc>https://safenow.help/features/</loc></url>
+  <url><loc>https://safenow.help/maps/</loc></url>
+  <url><loc>https://safenow.help/faq/</loc></url>
   <url><loc>https://safenow.help/support/</loc></url>
+  <url><loc>https://safenow.help/agencies/</loc></url>
+  <url><loc>https://safenow.help/privacy/</loc></url>
 </urlset>
