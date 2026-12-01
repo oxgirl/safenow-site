@@ -1423,3 +1423,32 @@ footer.site-footer,
   flex-wrap: nowrap;
 }
 .brand { min-width: 0; }
+
+
+/* About page: purpose line, scannable list, calm closing note */
+.doc-purpose {
+  font-family: var(--display);
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0.9rem 0 0.35rem;
+  max-width: 36rem;
+}
+.doc .about-list {
+  margin: 0.35rem 0 1rem;
+  padding-left: 1.2rem;
+}
+.doc .about-list li {
+  margin: 0.45rem 0;
+}
+.doc-note {
+  margin-top: 2rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.doc .mailing-address {
+  margin: 1rem 0 0;
+}
